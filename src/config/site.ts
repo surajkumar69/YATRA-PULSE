@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   brandName: "Yatra Pulse",
-  domainLabel: "YatraPulse.com",
-  siteUrl: "https://yatrapulse.com",
+  domainLabel: "YatraPulse.in",
+  siteUrl: "https://yatrapulse.in",
   tagline: "The Heartbeat of Travel",
   heroHeading: "Explore India. Discover the World.",
   heroSubheading:
